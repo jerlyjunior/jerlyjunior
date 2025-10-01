@@ -1,4 +1,10 @@
-## Hi there 👋
+## 👋 Olá, eu sou Jerly!
+🎨 **Designer Digital** | 💻 **Criativo em Tecnologia** | 🎬 **Produção de Audiovisual**
+
+Sou designer digital com experiência em artes vetoriais, edição de vídeo, animação no After Effects e produção de vídeos institucionais.  
+Atualmente também exploro o universo da tecnologia, criando aplicativos, jogos e experiências interativas que unem **design, narrativa e usabilidade**.  
+
+---
 
 <!--
 **jerlyjunior/jerlyjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
