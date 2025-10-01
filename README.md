@@ -19,6 +19,12 @@ Atualmente também exploro o universo da tecnologia, criando aplicativos, jogos 
 - Construir jogos com **histórias envolventes e sistemas inovadores**  
 
 ---
+## 📫 Onde me encontrar
+- 📧 **jerlyjunior@gmail.com**  
+- 💼 [LinkedIn – Jerly Correia](https://www.linkedin.com/in/jerly-correia)  
+
+---
+
 <!--
 **jerlyjunior/jerlyjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
