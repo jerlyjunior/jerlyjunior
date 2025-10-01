@@ -12,6 +12,13 @@ Atualmente também exploro o universo da tecnologia, criando aplicativos, jogos 
 - **Outros:** Motion Graphics, UI/UX, Storytelling  
 
 ---
+
+## 🌱 Interesses
+- Criar soluções digitais que unam **design + tecnologia**  
+- Explorar **realidade aumentada** e **narrativas interativas**  
+- Construir jogos com **histórias envolventes e sistemas inovadores**  
+
+---
 <!--
 **jerlyjunior/jerlyjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
