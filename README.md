@@ -6,6 +6,12 @@ Atualmente também exploro o universo da tecnologia, criando aplicativos, jogos 
 
 ---
 
+## 🛠️ Tecnologias e Ferramentas
+- **Design & Edição:** Illustrator, Photoshop, After Effects, Premiere  
+- **Dev & Interativo:** React Native, Firebase, Unity, Git  
+- **Outros:** Motion Graphics, UI/UX, Storytelling  
+
+---
 <!--
 **jerlyjunior/jerlyjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
